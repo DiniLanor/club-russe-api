@@ -1,0 +1,6 @@
+.env
+/node_modules
+# /public/uploads/*.png
+/public/uploads/*.jpeg
+/public/uploads/*.jpg
+/public/uploads/*.webp
